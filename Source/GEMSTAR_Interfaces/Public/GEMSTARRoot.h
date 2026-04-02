@@ -108,4 +108,7 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "GEMSTAR")
 	bool UseVisualizer = true;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "GEMSTAR")
+	bool UseROS2 = true;
 };

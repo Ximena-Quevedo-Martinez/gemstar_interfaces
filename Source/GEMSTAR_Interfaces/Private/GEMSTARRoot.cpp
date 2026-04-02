@@ -116,6 +116,10 @@ TMap<FString, FInnerConfig> AGEMSTARRoot::RegisterManagerAndGetConfiguration(AAc
 	{
 		return GetConfigurations("visualizer");
 	}
+	else if (ClassName.Contains("ros2"))
+	{
+		return GetConfigurations("ros2");
+	}
 	else {
 		UE_LOG(LogTemp, Log, TEXT("GEMSTAR ROOT: Could not match: %s"), *ClassName);
 		return TMap<FString, FInnerConfig>();
